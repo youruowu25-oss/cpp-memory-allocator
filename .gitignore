@@ -1,0 +1,22 @@
+
+# Compiled executables
+allocator_demo
+allocator_test
+allocator_final_test
+allocator_sanitized
+allocator_ubsan
+mmap_test
+asan_check
+
+# Object files
+*.o
+*.out
+
+# macOS debug symbols
+*.dSYM/
+
+# macOS metadata
+.DS_Store
+
+# Editor files
+.vscode/
