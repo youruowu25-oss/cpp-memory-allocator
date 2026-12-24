@@ -84,9 +84,7 @@ Tested on macOS using Clang.
 ### Run the Demo
 
 ```bash
-clang++ -std=c++17 -Wall -Wextra -g \
-main.cpp MemoryAllocator.cpp -o allocator_demo
-
+clang++ -std=c++17 -Wall -Wextra -g main.cpp MemoryAllocator.cpp -o allocator_demo
 ./allocator_demo
 ```
 
@@ -169,4 +167,5 @@ Potential improvements include:
 
 ## Technologies
 
-**C++17 · POSIX `mmap()` / `munmap()` · Memory Management · Pointer Arithmetic · Data Structures · Systems Programming**
+clang++ -std=c++17 -Wall -Wextra -g main.cpp MemoryAllocator.cpp -o allocator_demo
+./allocator_demo
